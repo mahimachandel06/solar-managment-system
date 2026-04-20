@@ -1,0 +1,179 @@
+
+
+
+/* Navbar styling */
+.navbar {
+    background-color: white; /* pure white navbar */
+    overflow: hidden;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    display: inline-block;
+    color: #007bff; /* light blue links */
+    text-align: center;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    background-color: #f2f2f2;
+    color: #0056b3;
+}
+
+/* Page background and layout */
+body.index-page {
+    background-image: url("../images/solarback pic.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding-top: 100px; /* space for navbar */
+}
+
+/* Headings */
+h1 {
+    font-size: 32px;
+    margin-top: 60px;
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-weight: 500;
+}
+
+.btn-login {
+    background-color: #4da6ff; /* light blue */
+}
+
+.btn-register {
+    background-color: #66cc99; /* light green */
+}
+
+.btn-login:hover {
+    background-color: #3399ff;
+}
+
+.btn-register:hover {
+    background-color: #55b386;
+}
+
+
+/* Login Page */
+body.login-page {
+    background-color: #f9f9f9;
+    background-image:url("../images/solarback pic.jpg");
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.login-container {
+    background: white;
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.login-container h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.login-container input, .login-container select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.login-container button {
+    width: 95%;
+    padding: 12px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #0056b3;
+}
+
+/* Register Page */
+body.register-page {
+    background-color: #eef9f3;
+    background-image: url("../images/solarback pic.jpg");
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.register-container {
+    background: white;
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.register-container h2 {
+    color: #28a745;
+    margin-bottom: 20px;
+}
+
+.register-container input, .register-container select {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.register-container button {
+    width: 95%;
+    padding: 12px;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background-color: #1e7e34;
+}

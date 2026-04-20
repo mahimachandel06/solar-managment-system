@@ -1,0 +1,95 @@
+/* 🌿 General Page Style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9; /* light green background */
+    margin: 0;
+    padding: 0;
+}
+
+/* 🌿 Navbar */
+.navbar {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.navbar a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #2e7d32;
+    font-weight: bold;
+}
+.navbar a:hover {
+    color: #1b5e20;
+}
+
+/* 🌿 Form Container */
+.form-container {
+    background-color: #ffffff;
+    width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.form-container h2 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2e7d32;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.form-container button:hover {
+    background-color: #1b5e20;
+}
+
+/* 🌿 Table Container */
+.table-container {
+    background-color: #ffffff;
+    width: 85%;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.table-container h2 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 20px;
+}
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table-container th, .table-container td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+.table-container th {
+    background-color: #2e7d32;
+    color: #fff;
+}
+.table-container tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+.table-container tr:hover {
+    background-color: #c8e6c9;
+}
