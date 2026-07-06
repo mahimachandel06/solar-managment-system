@@ -15,7 +15,7 @@ import jakarta.servlet.http.HttpServletResponse;
 
 public class RegisterServlet extends HttpServlet {
     public RegisterServlet() {
-        super(); // default constructor
+        super(); 
     }
 
     @Override
@@ -32,7 +32,7 @@ public class RegisterServlet extends HttpServlet {
 
 
         try {
-            // JDBC connection
+            
             Class.forName("com.mysql.cj.jdbc.Driver");
             Connection con = DriverManager.getConnection(
                     "jdbc:mysql://localhost:3307/solardb", "root", "2002mahi@0616");

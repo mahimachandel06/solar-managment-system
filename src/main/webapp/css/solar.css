@@ -1,4 +1,4 @@
-/* 🌿 General Page Style */
+/*  General Page Style */
 body {
     font-family: Arial, sans-serif;
     background-color: #e8f5e9; /* light green background */
@@ -6,7 +6,7 @@ body {
     padding: 0;
 }
 
-/* 🌿 Navbar */
+/*  Navbar */
 .navbar {
     background-color: #ffffff;
     padding: 10px 20px;
@@ -25,7 +25,7 @@ body {
     color: #1b5e20;
 }
 
-/* 🌿 Form Container */
+/*  Form Container */
 .form-container {
     background-color: #ffffff;
     width: 400px;
@@ -60,7 +60,7 @@ body {
     background-color: #1b5e20;
 }
 
-/* 🌿 Table Container */
+/*  Table Container */
 .table-container {
     background-color: #ffffff;
     width: 85%;

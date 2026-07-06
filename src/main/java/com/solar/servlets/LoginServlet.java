@@ -30,7 +30,7 @@ import jakarta.servlet.http.HttpSession;
         String password = request.getParameter("password");
 
         try {
-            // JDBC connection
+            
             Class.forName("com.mysql.cj.jdbc.Driver");
             Connection con = DriverManager.getConnection(
                     "jdbc:mysql://localhost:3307/solardb", "root", "2002mahi@0616");
@@ -45,7 +45,7 @@ import jakarta.servlet.http.HttpSession;
             if (rs.next()) {
                 String role = rs.getString("role");
 
-                // Session create
+                
                 HttpSession session = request.getSession();
                 session.setAttribute("username", username);
                 session.setAttribute("role", role);
@@ -53,16 +53,20 @@ import jakarta.servlet.http.HttpSession;
                 session.setAttribute("user_id", rs.getInt("id"));
 
 
-                // Redirect to user dashboard
-                response.sendRedirect("solar_add.jsp");
+                
+                if ("admin".equalsIgnoreCase(role)) {
+                    response.sendRedirect("adminDashboard.jsp");
+                } else {
+                    response.sendRedirect("user_dashboard.jsp");
+                }
             } else {
-                out.println("<h2>Invalid Username or Password</h2>");
+                response.sendRedirect("login.jsp?error=invalid");
             }
-
-
             con.close();
         } catch (Exception e) {
-            e.printStackTrace(out);
+            e.printStackTrace();
+            response.sendRedirect("login.jsp?error=server");
+
         }
     }
 }

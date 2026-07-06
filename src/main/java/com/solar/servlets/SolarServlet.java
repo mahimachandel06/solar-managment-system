@@ -14,12 +14,12 @@ public class SolarServlet extends HttpServlet {
     protected void doPost(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
 
-        // Parameters from JSP
+    
         String location = request.getParameter("location");
         String capacityKw = request.getParameter("capacity_kw");
         String installationDate = request.getParameter("installation_date");
 
-        // user_id session se fetch karo
+        
         HttpSession session = request.getSession();
         Integer userIdObj = (Integer) session.getAttribute("user_id");
         if (userIdObj == null) {

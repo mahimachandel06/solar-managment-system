@@ -42,7 +42,105 @@
     <url-pattern>/SolarServlet</url-pattern>
   </servlet-mapping>
 
+  <servlet>
+    <servlet-name>SolarViewServlet</servlet-name>
+    <servlet-class>com.solar.servlets.SolarViewServlet</servlet-class>
+  </servlet>
 
+  <servlet-mapping>
+    <servlet-name>SolarViewServlet</servlet-name>
+    <url-pattern>/SolarViewServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>EnergyServlet</servlet-name>
+    <servlet-class>com.solar.servlets.EnergyServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>EnergyServlet</servlet-name>
+    <url-pattern>/EnergyServlet</url-pattern>
+  </servlet-mapping>
+
+
+  <servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>com.solar.servlets.LogoutServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/LogoutServlet</url-pattern>
+  </servlet-mapping>
+
+
+  <servlet>
+    <servlet-name>AdminDashboardServlet</servlet-name>
+    <servlet-class>com.solar.servlets.AdminDashboardServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>AdminDashboardServlet</servlet-name>
+    <url-pattern>/AdminDashboardServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DeleteUserServlet</servlet-name>
+    <servlet-class>com.solar.servlets.DeleteUserServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>DeleteUserServlet</servlet-name>
+    <url-pattern>/deleteUser</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ManageUsersServlet</servlet-name>
+    <servlet-class>com.solar.servlets.ManageUsersServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>ManageUsersServlet</servlet-name>
+    <url-pattern>/ManageUsersServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ChartDataServlet</servlet-name>
+    <servlet-class>com.solar.servlets.ChartDataServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>ChartDataServlet</servlet-name>
+    <url-pattern>/ChartDataServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ViewReportsServlet</servlet-name>
+    <servlet-class>com.solar.servlets.ViewReportsServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>ViewReportsServlet</servlet-name>
+    <url-pattern>/ViewReportsServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>SystemSettingsServlet</servlet-name>
+    <servlet-class>com.solar.servlets.SystemSettingsServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>SystemSettingsServlet</servlet-name>
+    <url-pattern>/SystemSettingsServlet</url-pattern>
+  </servlet-mapping>
+  <servlet>
+    <servlet-name>BillServlet</servlet-name>
+    <servlet-class>com.solar.servlets.BillServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>BillServlet</servlet-name>
+    <url-pattern>/BillServlet</url-pattern>
+  </servlet-mapping>
 
 
 

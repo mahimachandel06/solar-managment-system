@@ -87,6 +87,17 @@ p {
 
 
 /* Login Page */
+
+.navbar {
+    background-color: white; /* pure white navbar */
+    overflow: hidden;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
 body.login-page {
     background-color: #f9f9f9;
     background-image:url("../images/solarback pic.jpg");
@@ -133,6 +144,17 @@ body.login-page {
 }
 
 /* Register Page */
+
+.navbar {
+    background-color: white; /* pure white navbar */
+    overflow: hidden;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
 body.register-page {
     background-color: #eef9f3;
     background-image: url("../images/solarback pic.jpg");
